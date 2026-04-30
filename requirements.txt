@@ -1,0 +1,22 @@
+# 深度学习核心框架
+torch==2.2.0
+torchvision==0.17.0
+
+# 数值计算库
+numpy==1.26.4
+
+# 数据可视化
+matplotlib==3.8.3
+
+# 数据处理
+pandas==2.2.1
+
+# 进度条显示
+tqdm==4.66.2
+
+# 模型评估指标
+scikit-learn==1.4.1.post1
+
+# 可选：GPU加速支持（如使用CUDA）
+# torch==2.2.0+cu121
+# torchvision==0.17.0+cu121
